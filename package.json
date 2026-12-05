@@ -3,7 +3,10 @@
   "version": "0.2.0",
   "description": "Sygnet PDF – prosty czytnik i edytor PDF z podpisami",
   "main": "src/main.js",
-  "author": "Autor Sygnet PDF",
+  "author": {
+  "name": "Daniel Rast",
+  "email": "daniel91pl@gmail.com"
+},
   "license": "MIT",
   "scripts": {
     "start": "electron .",
